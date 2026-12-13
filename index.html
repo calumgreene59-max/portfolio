@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <meta content="Calum Greene — Computer Science student portfolio." name="description">
+    <title>Calum Greene | Computing Portfolio</title>
+    <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body id="top">
+    <a class="visually-hidden-focusable p-3" href="#main">Skip to content</a>
+
+    <!-- Navigation bar -->
+    <nav aria-label="Main navigation" class="navbar navbar-expand-lg sticky-top border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#top">Calum Greene</a>
+            <button aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navigation" data-bs-toggle="collapse" type="button">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navigation">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item">
+                        <button class="btn contact-button ms-lg-2" data-bs-toggle="modal" data-bs-target="#contactModal" type="button">Contact Info</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main id="main">
+        <!-- Hero section and profile photo -->
+        <header aria-labelledby="hero-title" class="hero section-space">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-8">
+                        <h1 class="display-3 fw-bold" id="hero-title">Calum Greene</h1>
+                        <p class="lead text-body-secondary">Fourth-year Computer Science student at TU Dublin with an interest in cloud computing, IT infrastructure and networking.</p>
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <a class="btn contact-button px-4" href="#projects">View projects</a>
+                            <button class="btn btn-outline-secondary px-4" data-bs-target="#contactModal" data-bs-toggle="modal" type="button">Contact me</button>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 text-center">
+                        <img src="images/profile.jpg" alt="Calum Greene" class="profile-image img-fluid" width="280" height="280">
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- About me -->
+        <section class="section-space border-top" id="about">
+            <div class="container">
+                <h2>About me</h2>
+                <div class="row g-4 mt-2">
+                    <div class="col-lg-8">
+                        <p>I'm Calum Greene, a fourth-year Computer Science student at Technological University Dublin. My studies have given me experience with cloud platforms, networking, virtualisation and software development.</p>
+                        <p>I enjoy solving technical problems and exploring how reliable IT systems can support real organisations. My work placement in IT support also gave me experience communicating with users and working in a professional environment.</p>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h3 class="h5">Current focus</h3>
+                                <p class="mb-0 text-body-secondary">Cloud monitoring, infrastructure reliability and developing practical IT skills.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education and module grades -->
+        <section class="section-space section-alt border-top" id="education">
+            <div class="container">
+                <h2>Education</h2>
+                <!-- University and academic performance -->
+                <div class="card mt-4">
+                    <div class="card-body p-4">
+                        <div class="row align-items-center g-4">
+                            <div class="col-md-7">
+                                <p class="text-body-secondary small mb-2">University</p>
+                                <h3 class="h4">Technological University Dublin</h3>
+                                <p class="mb-1">Computing studies</p>
+                                <p class="text-body-secondary mb-0">2023 – Present | Fourth-year Computer Science</p>
+                            </div>
+                            <div class="col-md-5">
+                                <div class="academic-results">
+                                    <h3 class="h6 text-body-secondary">Academic performance</h3>
+                                    <p class="gpa mb-0">2.6</p>
+                                    <p class="mb-1">Grade Point Average</p>
+                                    <p class="small text-body-secondary mb-0">Year 3 (2025–2026)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Expandable year groups -->
+                <div class="accordion mt-4" id="educationAccordion">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button aria-controls="year4" aria-expanded="true" class="accordion-button" data-bs-target="#year4" data-bs-toggle="collapse" type="button">Year 4 · Current modules</button>
+                        </h3>
+                        <div class="accordion-collapse collapse show" data-bs-parent="#educationAccordion" id="year4">
+                            <div class="accordion-body">
+                                <div class="table-responsive">
+                                    <table class="table align-middle mb-0">
+                                        <thead>
+                                            <tr> <th scope="col">Module</th> <th scope="col">Grade</th> </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr> <td>Public Cloud Architecture</td> <td>Pending final result</td> </tr>
+                                            <tr> <td>Private Cloud Architecture</td> <td>Pending final result</td> </tr>
+                                            <tr> <td>Enterprise</td> <td>Pending final result</td> </tr>
+                                            <tr> <td>Ethics</td> <td>Pending final result</td> </tr>
+                                            <tr> <td>Visualisation</td> <td>Pending final result</td> </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project cards, search and category filter -->
+        <section class="section-space border-top" id="projects">
+            <div class="container">
+                <h2>Projects</h2>
+                <p class="text-body-secondary">Explore my academic work and technical projects.</p>
+                <div class="row g-3 align-items-end my-3">
+                    <div class="col-md-8">
+                        <label class="form-label" for="projectSearch">Search projects</label>
+                        <input class="form-control" id="projectSearch" placeholder="Try AWS, Tableau or Ubuntu" type="search"/>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label" for="projectCategory">Category</label>
+                        <select class="form-select" id="projectCategory">
+                            <option value="all">All categories</option>
+                            <option value="cloud">Cloud computing</option>
+                            <option value="networking">Networking</option>
+                            <option value="data">Data visualisation</option>
+                        </select>
+                    </div>
+                </div>
+                <p aria-live="polite" class="small text-body-secondary" id="projectCount" role="status"></p>
+
+                <!-- Project cards -->
+                <div class="row g-3" id="projectGrid">
+                    <div class="col-md-6 col-lg-4 project-item" data-category="cloud" data-keywords="AWS, OpenCart, k6, OpenTelemetry, Ubuntu, MySQL">
+                        <article class="card project-card h-100">
+                            <div class="card-body d-flex flex-column">
+                                <p class="project-year">Fourth year – Final project</p>
+                                <h3 class="h5">SwiftCart Ireland</h3>
+                                <p class="text-body-secondary">Researching cloud monitoring and server recovery for a fictional online retailer.</p>
+                                <button class="btn btn-outline-secondary mt-auto align-self-start" type="button" data-bs-toggle="modal" data-bs-target="#swiftcartModal">Details</button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="networking" data-keywords="VirtualBox, Ubuntu, Linux, Networking">
+                        <article class="card project-card h-100">
+                            <div class="card-body d-flex flex-column">
+                                <p class="project-year">Fourth year – Private cloud</p>
+                                <h3 class="h5">Private Cloud Architecture</h3>
+                                <p class="text-body-secondary">Building and testing an isolated network of Ubuntu virtual machines.</p>
+                                <button class="btn btn-outline-secondary mt-auto align-self-start" type="button" data-bs-toggle="modal" data-bs-target="#privateCloudModal">Details</button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="data" data-keywords="Tableau, CSV, Data analysis, Data visualisation">
+                        <article class="card project-card h-100">
+                            <div class="card-body d-flex flex-column">
+                                <p class="project-year">Fourth year – Data visualisation</p>
+                                <h3 class="h5">Formula 1 Data Visualisation</h3>
+                                <p class="text-body-secondary">An interactive Tableau dashboard comparing Formula 1 performance from 2010 to 2021.</p>
+                                <button class="btn btn-outline-secondary mt-auto align-self-start" type="button" data-bs-toggle="modal" data-bs-target="#formulaOneModal">Details</button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="cloud" data-keywords="AWS, EC2, VPC, S3, CloudFormation, Auto Scaling">
+                        <article class="card project-card h-100">
+                            <div class="card-body d-flex flex-column">
+                                <p class="project-year">Third year and fourth year – Cloud labs</p>
+                                <h3 class="h5">AWS Cloud Infrastructure</h3>
+                                <p class="text-body-secondary">Hands-on work with AWS networking, virtual servers and storage.</p>
+                                <button class="btn btn-outline-secondary mt-auto align-self-start" type="button" data-bs-toggle="modal" data-bs-target="#awsModal">Details</button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="cloud" data-keywords="Google Cloud Shell, Supabase, HTML, CSS, Scripting">
+                        <article class="card project-card h-100">
+                            <div class="card-body d-flex flex-column">
+                                <p class="project-year">Second year – Academic project</p>
+                                <h3 class="h5">Building Heating Control Website</h3>
+                                <p class="text-body-secondary">A website that allows users to control the temperature of a fictional building.</p>
+                                <button class="btn btn-outline-secondary mt-auto align-self-start" type="button" data-bs-toggle="modal" data-bs-target="#googleCloudModal">Details</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <p class="alert alert-secondary mt-3 d-none" id="noProjects">No matching projects. Try a different search or category.</p>
+            </div>
+        </section>
+
+        <!-- Work experience -->
+        <section class="section-space section-alt border-top" id="experience">
+            <div class="container">
+                <h2>Work experience</h2>
+                <article class="timeline mt-4">
+                    <p class="small text-body-secondary mb-1">MARCH – SEPTEMBER 2026 · SIX-MONTH PLACEMENT</p>
+                    <h3 class="h4">South Dublin County Council</h3>
+                    <p class="fw-semibold">IT Support Intern · End-User ICT Team</p>
+                    <p>During my third-year work placement, I worked with the End-User ICT team, supporting staff with everyday technical issues and gaining experience in a professional IT environment.</p>
+                    <h4 class="h6">Key responsibilities</h4>
+                    <ul class="text-body-secondary mb-0">
+                        <li>Set up and reimaged laptops, installed software and configured devices for staff.</li>
+                        <li>Assisted with IT support tickets and troubleshooting Windows and hardware issues.</li>
+                        <li>Helped set up monitors, docking stations, printers and other office equipment.</li>
+                        <li>Supported the team during network and cybersecurity-related incidents.</li>
+                        <li>Communicated with staff and colleagues to resolve technical problems.</li>
+                    </ul>
+                </article>
+                <article class="timeline mt-4">
+                    <p class="small text-body-secondary mb-1">FEBRUARY 2024 – MARCH 2025</p>
+                    <h3 class="h4">Spraoi Fun World</h3>
+                    <p class="fw-semibold">Customer service experience</p>
+                    <p>Worked in a busy customer-facing environment, assisting customers and communicating with parents. This role helped me develop my communication skills, teamwork and ability to take responsibility.</p>
+
+                </article>
+            </div>
+        </section>
+
+        <!-- Technical skills -->
+        <section class="section-space border-top" id="skills">
+            <div class="container">
+                <h2>Technical skills</h2>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h3 class="h5">Cloud &amp; infrastructure</h3>
+                                <p class="mb-0 text-body-secondary">AWS, Google Cloud Shell, EC2, VPC, CloudFormation, VirtualBox, Linux</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h3 class="h5">Development &amp; data</h3>
+                                <p class="mb-0 text-body-secondary">HTML, CSS, JavaScript, SQL, Supabase, Tableau</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h3 class="h5">IT support &amp; testing</h3>
+                                <p class="mb-0 text-body-secondary">Troubleshooting, networking, k6, OpenTelemetry</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements -->
+        <section class="section-space section-alt border-top" id="achievements">
+            <div class="container">
+                <h2>Achievements</h2>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h3 class="h5">IT industry experience</h3>
+                                <p class="mb-0">Completed a six-month IT support placement at South Dublin County Council, gaining hands-on experience supporting staff and deploying equipment.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h3 class="h5">Cloud infrastructure practice</h3>
+                                <p class="mb-0">Built and tested virtual networks and cloud infrastructure through academic labs.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h3 class="h5">Final-year research</h3>
+                                <p class="mb-0">Developed early prototypes and researched cloud monitoring for SwiftCart Ireland, a fictional online retailer.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact details -->
+        <section class="section-space border-top" id="contact">
+            <div class="container">
+                <h2>Contact me</h2>
+                <p>I'm interested in graduate opportunities in computing, IT support and cloud infrastructure.</p>
+                <p class="text-body-secondary">Based in Ireland. Feel free to get in touch by email, phone or LinkedIn.</p>
+                <div class="contact-details mb-3">
+                    <p><strong>Email:</strong> <a href="mailto:calumgreene59@gmail.com">calumgreene59@gmail.com</a></p>
+                    <p><strong>Phone:</strong> <a href="tel:+353896575496">+353 89 657 5496</a></p>
+                    <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/calum-greene-tud/" target="_blank" rel="noopener noreferrer">calum-greene-tud</a></p>
+                </div>
+                <button class="btn contact-button" data-bs-target="#contactModal" data-bs-toggle="modal" type="button">View contact details</button>
+            </div>
+        </section>
+
+        <!-- Hobbies and interests -->
+        <section class="section-space section-alt border-top" id="interests">
+            <div class="container">
+                <h2>Hobbies &amp; interests</h2>
+                <p class="mb-0">PC building, gaming and keeping up with developments in technology. I enjoy learning how hardware and software work together.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-5">
+                    <h2 class="h4">Calum Greene</h2>
+                    <p>Fourth-year Computer Science student interested in cloud computing, networking and IT infrastructure.</p>
+                    <p class="mb-0">TU Dublin, Ireland</p>
+                </div>
+                <div class="col-md-3">
+                    <h3 class="h6">Quick links</h3>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="#about">About me</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#experience">Work experience</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h3 class="h6">Get in touch</h3>
+                    <ul class="list-unstyled mb-3">
+                        <li><a href="#contact">Contact me</a></li>
+                        <li><a href="mailto:calumgreene59@gmail.com">Email</a></li>
+                        <li><a href="https://www.linkedin.com/in/calum-greene-tud/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <small>© 2026 Calum Greene</small>
+        </div>
+    </footer>
+
+    <!-- Contact details modal -->
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <h2 class="modal-title h4" id="contactModalTitle">Contact details</h2>
+                    <div class="contact-details mt-3 mb-4">
+                        <p><strong>Email:</strong> <a href="mailto:calumgreene59@gmail.com">calumgreene59@gmail.com</a></p>
+                        <p><strong>Phone:</strong> <a href="tel:+353896575496">+353 89 657 5496</a></p>
+                        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/calum-greene-tud/" target="_blank" rel="noopener noreferrer">calum-greene-tud</a></p>
+                    </div>
+                    <button class="btn btn-outline-secondary" type="button" onclick="copyEmail()">Copy email</button>
+                    <button class="btn btn-outline-secondary" type="button" data-bs-dismiss="modal">Close</button>
+                    <p class="small mt-2 mb-0" id="copyMessage" role="status"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project details modals -->
+    <div class="modal fade" id="swiftcartModal" tabindex="-1" aria-labelledby="swiftcartTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <h2 class="modal-title h4" id="swiftcartTitle">SwiftCart Ireland</h2>
+                    <p class="text-body-secondary mt-3">SwiftCart Ireland is a fictional online retailer that I created as a case study for my final-year project. The project explores how cloud monitoring can help a small business detect server failures and improve reliability. I set up OpenCart with a separate database in local Ubuntu virtual machines, tested website performance with k6 and explored request tracing with OpenTelemetry. The project is currently at the research and early prototyping stage, with cloud deployment and automatic recovery planned for the next stage.</p>
+                    <p class="small"><strong>Technologies:</strong> AWS, OpenCart, k6, OpenTelemetry, Ubuntu, MySQL</p>
+                    <button class="btn btn-outline-secondary mt-2" type="button" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="privateCloudModal" tabindex="-1" aria-labelledby="privateCloudTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <h2 class="modal-title h4" id="privateCloudTitle">Private Cloud Architecture</h2>
+                    <p class="text-body-secondary mt-3">I used VirtualBox to create three Ubuntu virtual machines and test different network configurations. I configured routing through a middleman virtual machine and verified connectivity with ping tests, including a successful test with zero packet loss. I also explored snapshots and virtual machine export.</p>
+                    <p class="small"><strong>Technologies:</strong> VirtualBox, Ubuntu, Linux, Networking</p>
+                    <button class="btn btn-outline-secondary mt-2" type="button" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="formulaOneModal" tabindex="-1" aria-labelledby="formulaOneTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <h2 class="modal-title h4" id="formulaOneTitle">Formula 1 Data Visualisation</h2>
+                    <p class="text-body-secondary mt-3">I created an interactive Tableau dashboard with eight worksheets to explore Formula 1 race results. The dashboard compares drivers and constructors, starting and finishing positions, nationality and race conditions. I used filters and parameters to let users explore different seasons and performance measures.</p>
+                    <p class="small"><strong>Technologies:</strong> Tableau, CSV, Data analysis, Data visualisation</p>
+                    <button class="btn btn-outline-secondary mt-2" type="button" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="awsModal" tabindex="-1" aria-labelledby="awsTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <h2 class="modal-title h4" id="awsTitle">AWS Cloud Infrastructure</h2>
+                    <p class="text-body-secondary mt-3">Through practical AWS labs, I gained experience configuring virtual private clouds, subnets, route tables, EC2 instances and S3 storage. I also worked with CloudFormation and explored Auto Scaling and load balancing to understand how cloud infrastructure can be deployed and managed.</p>
+                    <p class="small"><strong>Technologies:</strong> AWS, EC2, VPC, S3, CloudFormation, Auto Scaling</p>
+                    <button class="btn btn-outline-secondary mt-2" type="button" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="googleCloudModal" tabindex="-1" aria-labelledby="googleCloudTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <h2 class="modal-title h4" id="googleCloudTitle">Building Heating Control Website</h2>
+                    <p class="text-body-secondary mt-3">During my second year, I developed a website that allowed users to control the heating temperature of a fictional building. I used Google Cloud Shell to run scripts and Supabase to store temperature data. The website refreshed to display the updated temperature after changes were made.</p>
+                    <p class="small"><strong>Technologies:</strong> Google Cloud Shell, Supabase, HTML, CSS, Scripting</p>
+                    <button class="btn btn-outline-secondary mt-2" type="button" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

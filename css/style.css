@@ -1,0 +1,162 @@
+/* Page layout */
+html {
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1080px;
+}
+
+.section-space {
+    padding: 50px 0;
+}
+
+.section-alt {
+    background-color: #f2f7f6;
+}
+
+h2 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Navigation and profile */
+.navbar {
+    background-color: white;
+}
+
+.hero {
+    padding: 70px 0;
+}
+
+.profile-image {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #176b67;
+}
+
+/* Education */
+.academic-results {
+    border-left: 1px solid #dee2e6;
+    padding-left: 25px;
+}
+
+.gpa {
+    font-size: 64px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #176b67;
+}
+
+/* Project cards and pop-ups */
+.card, .modal-content {
+    border-radius: 12px;
+}
+
+.project-card .card-body {
+    padding: 22px;
+}
+
+.project-year {
+    font-size: 13px;
+    font-weight: bold;
+    color: #606b78;
+}
+
+.modal-body {
+    padding: 30px;
+}
+
+.contact-details p {
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+/* Experience */
+.timeline {
+    border-left: 2px solid #176b67;
+    padding-left: 20px;
+}
+
+.accent {
+    color: #176b67;
+}
+
+/* Buttons and links */
+.contact-button {
+    background-color: #176b67;
+    border: 1px solid #176b67;
+    color: white;
+}
+
+.contact-button:hover, .contact-button:focus {
+    background-color: #11534f;
+    border-color: #11534f;
+    color: white;
+}
+
+.contact-details a {
+    color: #176b67;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #163e40;
+    color: #f3f8f7;
+    padding: 45px 0 24px;
+}
+
+.site-footer h2, .site-footer h3 {
+    color: white;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.site-footer p, .site-footer small {
+    color: #cce0dc;
+}
+
+.site-footer a {
+    color: #d3ebe5;
+    text-decoration: none;
+}
+
+.site-footer a:hover, .site-footer a:focus {
+    color: white;
+    text-decoration: underline;
+}
+
+.site-footer li {
+    margin-bottom: 7px;
+}
+
+.site-footer hr {
+    border-color: #9dc5bc;
+    margin: 30px 0 18px;
+}
+
+/* Mobile layout */
+@media (max-width: 767px) {
+    .section-space, .hero {
+        padding: 35px 0;
+    }
+
+    .academic-results {
+        border-left: none;
+        border-top: 1px solid #dee2e6;
+        padding-left: 0;
+        padding-top: 20px;
+    }
+
+    .profile-image {
+        width: 200px;
+        height: 200px;
+    }
+}
